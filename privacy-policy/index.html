@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy Policy — ListingPilot - Meesho form fill</title>
+<meta name="description" content="Privacy policy for the ListingPilot - Meesho form fill Chrome extension by Nishant Sharma.">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/plex-mono-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face {
+  font-family: "Plex Mono";
+  src: url("../assets/fonts/plex-mono-400-latin.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plex Mono";
+  src: url("../assets/fonts/plex-mono-500-latin.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+:root {
+  --bg: #0c0c0c;
+  --fg: #d6d6d6;
+  --dim: #8a8a8a;
+  --rule: #262626;
+  --accent: #e0b36a;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 15px/1.7 "Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+main {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 5rem;
+}
+.top { display: flex; justify-content: space-between; gap: 1rem; color: var(--dim); font-size: 13px; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--fg); }
+h1 { font-size: 1.5rem; font-weight: 500; line-height: 1.3; margin: 2.5rem 0 .25rem; }
+h2 { font-size: 1rem; font-weight: 500; margin: 2.5rem 0 .5rem; color: var(--fg); }
+h2::before { content: "## "; color: var(--dim); }
+.meta { color: var(--dim); font-size: 13px; margin: 0 0 2rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+code { color: var(--accent); font-family: inherit; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0 1.5rem; }
+footer { color: var(--dim); font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="top" aria-label="Site">
+    <a href="../">← nishcore.vercel.app</a>
+    <span>privacy-policy</span>
+  </nav>
+
+  <h1>Privacy Policy<br>ListingPilot - Meesho form fill</h1>
+  <p class="meta">Chrome extension ID <code>iaghonkdkjldnjhgoljnamhjjkbnpbdk</code> · Effective 5 December 2026</p>
+
+  <p>This policy explains what the ListingPilot - Meesho form fill extension (“the extension”) handles and what it does with it. The extension is built and maintained by Nishant Sharma. In short: it moves a product's details from your own ListingPilot app into the Meesho form open in your browser. It does not collect your data, send it to the developer, or share it with anyone.</p>
+
+  <h2>What the extension does</h2>
+  <p>The extension fills the Add Single Catalog form in the Meesho supplier panel (<code>supplier.meesho.com</code>) using a product you have approved in ListingPilot. It never presses Submit or Save. You review the form and submit it on Meesho yourself.</p>
+
+  <h2>Data the extension handles</h2>
+  <ul>
+    <li><strong>Product details.</strong> The values of the product you choose (title, category, price, sizes, attributes and similar fields), read from the ListingPilot backend running on your own computer at <code>http://localhost:8000</code>.</li>
+    <li><strong>Product photos.</strong> The photos of that product, downloaded through signed links from your own ListingPilot storage (<code>*.supabase.co</code>) and added to the Meesho form.</li>
+    <li><strong>Selected product ID.</strong> When you click “Fill on Meesho” in your local ListingPilot app (<code>http://localhost:3000</code>), the ID of that product is kept in <code>chrome.storage.session</code> so the side panel can pick it up. It lives in memory only, is never written to disk, and is cleared when you are done with the product or close the browser.</li>
+    <li><strong>The Meesho form page.</strong> On <code>supplier.meesho.com</code> the extension reads the Add Single Catalog form's fields and options so it can fill them and report which ones were filled. It does not read other pages, your orders, payments, messages or account details.</li>
+  </ul>
+
+  <h2>What the extension does not do</h2>
+  <ul>
+    <li>It does not collect, store or send any data to the developer or to any server run by the developer. There are no analytics, tracking, telemetry or advertising.</li>
+    <li>It does not collect personal information, passwords, credentials, payment details, location or browsing history.</li>
+    <li>It does not monitor your activity, keystrokes or clicks.</li>
+    <li>It does not sell, rent or transfer your data to anyone.</li>
+    <li>It does not use AI or any outside service to guess or generate values.</li>
+  </ul>
+
+  <h2>Where your data goes</h2>
+  <p>Product details and photos travel only between services you control and the Meesho page you have open: your local ListingPilot backend and app, your own ListingPilot storage, and the Meesho form in your browser. Data reaches Meesho only when you press Submit on Meesho yourself, and from then on Meesho's own privacy policy applies.</p>
+
+  <h2>Permissions</h2>
+  <ul>
+    <li><code>sidePanel</code> shows your products, runs the fill steps and shows a report for each field.</li>
+    <li><code>storage</code> holds the selected product ID in session storage, as described above.</li>
+    <li>Host access to <code>localhost:8000</code>, <code>localhost:3000</code>, <code>*.supabase.co</code> and <code>supplier.meesho.com</code> is used only for the purposes listed in this policy.</li>
+  </ul>
+
+  <h2>Chrome Web Store User Data Policy</h2>
+  <p>The use of information received by the extension adheres to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" rel="noopener">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Data is used only to provide the extension's single purpose of filling the Meesho form, is not transferred to third parties, is not used for advertising, and is not used to determine creditworthiness or for lending.</p>
+
+  <h2>Data retention and deletion</h2>
+  <p>The extension keeps nothing beyond the session-only product ID. Uninstalling the extension removes it entirely. Your product data stays in your own ListingPilot setup, where you control it.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If the extension's handling of data changes, this page will be updated and the effective date above will change.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:business.nishant777@gmail.com">business.nishant777@gmail.com</a> or <a href="https://www.linkedin.com/in/nishant-developer" rel="noopener">LinkedIn</a>.</p>
+
+  <p>ListingPilot isn't affiliated with or endorsed by Meesho.</p>
+
+  <hr>
+  <footer>© 2026 Nishant Sharma</footer>
+</main>
+</body>
+</html>
